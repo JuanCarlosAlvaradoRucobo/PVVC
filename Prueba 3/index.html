@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSINT Framework - Inteligencia</title>
+    <link rel="stylesheet" href="osint_styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🔍 OSINT Framework</h1>
+        <div class="controls">
+            <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Oscuro</button>
+        </div>
+    </div>
+
+    <div id="mainView">
+        <div class="graph-container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" 
+                    placeholder="🔍 Buscar herramientas OSINT..."
+                    onkeyup="searchTool()">
+            </div>
+            <div class="graph" id="graphContainer"></div>
+        </div>
+    </div>
+
+    <div id="detailView">
+        <div class="search-bar">
+            <button class="back-btn" onclick="backToMain()">← Volver</button>
+        </div>
+
+        <div class="detail-header">
+            <h2 id="toolTitle"></h2>
+            <p class="tool-description" id="toolDescription"></p>
+        </div>
+
+        <div class="cards-container" id="cardsContainer"></div>
+    </div>
+
+    <script src="osint_app.js"></script>
+    <script src="osint_data.js"></script>
+</body>
+</html>
